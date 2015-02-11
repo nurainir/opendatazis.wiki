@@ -19,9 +19,9 @@ ODZIS adalah sebuah layanan yang bertujuan untuk mengumpulkan dan mempublikasika
 6. Pemerintah
 
 #Bagaimana cara berkontribusi di ODZIS ?
-Siapapun anda dan dengan background apapun (IT dan NON IT) dapat berkontribusi disini. Kami membutuhkan anda untk bergerak mengumpulkan dan mempublikasikan data ini. Lebih lanjut simak di halaman Kontribusi
+Siapapun anda dan dengan background apapun (IT dan NON IT) dapat berkontribusi disini. Kami membutuhkan anda untk bergerak mengumpulkan dan mempublikasikan data ini. Lebih lanjut simak di halaman [Kontribusi](kontribusi)
 
 #Bagaimana cara memakai ODZIS ?
 Kami akan menyediakan data dump dalam bentuk CSV dan RDF. Selain itu, disediakan pula facet browser untuk pencarian dan sparql end point untuk developer aplikasi.
 
-Saat ini kami masih dalam tahap pengumpulan data. Namun anda dapat melihat dari teknologi yang kami gunakan disini. Untuk perkembangan layanan ini, silahkan ikuti kami di twitter @opendatazis
+Saat ini kami masih dalam tahap pengumpulan data. Namun anda dapat melihat dari teknologi yang kami gunakan [disini](teknologi). Untuk perkembangan layanan ini, silahkan ikuti kami di twitter @opendatazis
