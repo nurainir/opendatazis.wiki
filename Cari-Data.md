@@ -1,2 +1,2 @@
 #Pencarian data
-Saat ini kami masih dalam tahap pengumpulan data, mohon bantuan anda untuk berkontribusi([lihat disini](kontribusi)). Anda juga dapat melihat dari [teknologi](teknologi) yang kami gunakan disini. Untuk perkembangan layanan ini, silahkan ikuti kami di twitter [@opendatazis](http://twitter.cpm/opendatazis)
+Saat ini kami masih dalam tahap pengumpulan data, mohon bantuan anda untuk berkontribusi([lihat disini](kontribusi)). Anda juga dapat melihat dari [teknologi](teknologi) yang kami gunakan disini. Untuk perkembangan layanan ini, silahkan ikuti kami di twitter [@opendatazis](http://twitter.com/opendatazis)
